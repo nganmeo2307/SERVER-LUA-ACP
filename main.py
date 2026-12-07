@@ -1347,7 +1347,7 @@ def send_top1():
         return jsonify({"status": False, "msg": "Thiếu dữ liệu hoặc nghi ngờ Spam"}), 400
 
     clean_caption = caption.replace('\r', '')
-    safe_pattern = r"^🏆 <b>PAK LUA VIP ACP</b> 🏆\n🔥 <b>AUTO FEEDBACK VIP</b> 🔥\n⏰ <b>Thời gian: .*</b>\n👤 <b>Tên nhân vật: \*\*\*\*\*</b>\n🔑 <b>UID: .*</b>\n🔫 <b>Số Kill: \d+</b>\n🎖 <b>Rank: .*</b>\n💬 <b>MUA MOD VIP IB ADMIN @anhcuongkholuong</b>$"
+    safe_pattern = r"^🏆 <b>PAK LUA VIP ACP</b> 🏆\n🔥 <b>AUTO FEEDBACK VIP</b> 🔥\n⏰ <b>Thời gian: .*</b>\n👤 <b>Tên nhân vật: \*\*\*\*\*</b>\n🔑 <b>UID: .*</b>\n🔫 <b>Số Kill: \d+</b>\n🎖 <b>Rank: .*</b>\n💬 <b>MUA MOD VIP IB ADMIN @acpmodpubg</b>$"
     
     if not re.match(safe_pattern, clean_caption):
         try:
